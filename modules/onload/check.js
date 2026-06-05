@@ -1,4 +1,4 @@
-module.exports = async function ({ api, models }) {
+hmodule.exports = async function ({ api, models }) {
     const users = require('./../../includes/controllers/users');
     const Users = await users({ api, models });
     const path = require("path");
